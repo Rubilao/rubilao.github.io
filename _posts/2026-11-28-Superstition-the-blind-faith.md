@@ -5,7 +5,7 @@ title: "Superstition: The Blind Faith"
 
 Superstition: The Blind Faith
 God, as anyone may say, created the universe. And this has been the story for thousands of years. And yet it has never been questioned so 
-much, not until the 20th century. In this article, we shall see all the aspects of such belief, and we will explore the various perspectives of people toward the concept of “God”.
+much, not until the 20th century. In this article, we shall see all the aspects of such belief, and we will explore the various perspectives of people toward the concept of “God”. 
 
 ### 1.1 Introduction
 
